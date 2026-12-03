@@ -1,0 +1,1075 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yes Food - Order Delicious Food Online</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo" aria-label="Yes Food Home">
+                <span class="logo-badge">✓</span>
+                <span class="logo-text">Yes Food</span>
+            </a>
+            <nav class="nav-menu" role="navigation" aria-label="Main navigation">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#categories" class="nav-link">Categories</a>
+                <a href="#restaurants" class="nav-link">Restaurants</a>
+                <a href="#how-it-works" class="nav-link">How It Works</a>
+                <a href="#testimonials" class="nav-link">Reviews</a>
+                <a href="#app" class="nav-link">App</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="#login" class="btn btn-ghost">Login</a>
+                <a href="#signup" class="btn btn-primary">Get Started</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-bg" aria-hidden="true">
+            <div class="hero-shape shape-1"></div>
+            <div class="hero-shape shape-2"></div>
+            <div class="hero-shape shape-3"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-badge">🔥 Trending in 50+ Cities</span>
+                <h1 id="hero-title" class="hero-title">
+                    Order <span class="highlight">Delicious Food</span> in Minutes
+                </h1>
+                <p class="hero-description">
+                    Discover the best restaurants near you. Fast delivery, real-time tracking, and exclusive deals on
+                    every order.
+                </p>
+                <div class="hero-search">
+                    <div class="search-wrapper">
+                        <span class="search-icon">📍</span>
+                        <input type="text" class="search-input" placeholder="Enter your delivery address"
+                            autocomplete="off">
+                        <span class="search-divider"></span>
+                        <button class="btn btn-primary search-btn">Find Food</button>
+                    </div>
+                    <p class="search-hint">Delivery to <strong>Connaught Place, Delhi</strong> · Change location</p>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">15,000+</span>
+                        <span class="stat-label">Partner Restaurants</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number">2M+</span>
+                        <span class="stat-label">Happy Customers</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number">28 min</span>
+                        <span class="stat-label">Avg Delivery Time</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number">4.8★</span>
+                        <span class="stat-label">App Store Rating</span>
+                    </div>
+                </div>
+                <div class="hero-trust">
+                    <span class="trust-label">Trusted by food lovers everywhere</span>
+                    <div class="trust-badges">
+                        <img src="https://img.icons8.com/color/48/000000/apple.png" alt="App Store" class="trust-badge">
+                        <img src="https://img.icons8.com/color/48/000000/google-play.png" alt="Google Play"
+                            class="trust-badge">
+                        <img src="https://img.icons8.com/color/48/000000/tripadvisor.png" alt="TripAdvisor"
+                            class="trust-badge">
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="phone-mockup">
+                    <div class="phone-frame">
+                        <div class="phone-screen">
+                            <div class="app-preview">
+                                <div class="app-header">
+                                    <div class="app-dots">
+                                        <span></span><span></span><span></span>
+                                    </div>
+                                </div>
+                                <div class="app-content">
+                                    <div class="app-search">🔍 Search restaurants...</div>
+                                    <div class="app-categories">
+                                        <div class="app-cat">🍕</div>
+                                        <div class="app-cat">🍔</div>
+                                        <div class="app-cat">🥢</div>
+                                        <div class="app-cat">🍣</div>
+                                        <div class="app-cat">🌮</div>
+                                    </div>
+                                    <div class="app-restaurants">
+                                        <div class="app-rest">
+                                            <div class="app-rest-img"></div>
+                                            <div class="app-rest-info">
+                                                <div class="app-rest-name">Pizza Palace</div>
+                                                <div class="app-rest-meta">4.5★ · 25 min · ₹200</div>
+                                            </div>
+                                        </div>
+                                        <div class="app-rest">
+                                            <div class="app-rest-img"></div>
+                                            <div class="app-rest-info">
+                                                <div class="app-rest-name">Burger Hub</div>
+                                                <div class="app-rest-meta">4.3★ · 30 min · ₹150</div>
+                                            </div>
+                                        </div>
+                                        <div class="app-rest">
+                                            <div class="app-rest-img"></div>
+                                            <div class="app-rest-info">
+                                                <div class="app-rest-name">Sushi Zen</div>
+                                                <div class="app-rest-meta">4.7★ · 20 min · ₹400</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="app-nav">
+                                    <div class="app-nav-item active">🏠</div>
+                                    <div class="app-nav-item">🔍</div>
+                                    <div class="app-nav-item">🛒</div>
+                                    <div class="app-nav-item">👤</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="floating-card card-1">
+                    <span class="card-icon">🚀</span>
+                    <div class="card-text">
+                        <strong>Lightning Delivery</strong>
+                        <span>15 min avg</span>
+                    </div>
+                </div>
+                <div class="floating-card card-2">
+                    <span class="card-icon">💰</span>
+                    <div class="card-text">
+                        <strong>Best Price Guarantee</strong>
+                        <span>No hidden fees</span>
+                    </div>
+                </div>
+                <div class="floating-card card-3">
+                    <span class="card-icon">🎁</span>
+                    <div class="card-text">
+                        <strong>Exclusive Offers</strong>
+                        <span>Up to 50% OFF</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll" aria-hidden="true">
+            <span class="scroll-text">Scroll</span>
+            <div class="scroll-arrow">↓</div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories" id="categories" aria-labelledby="categories-title">
+        <div class="container">
+            <header class="section-header">
+                <span class="section-tag">Explore</span>
+                <h2 id="categories-title" class="section-title">Popular Cuisines</h2>
+                <p class="section-subtitle">From comfort food to exotic flavors, find exactly what you're craving</p>
+            </header>
+            <div class="categories-grid">
+                <a href="#" class="category-card" style="--cat-color: #ff6b35;">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=500&h=400&fit=crop"
+                            alt="Pizza" loading="lazy">
+                        <div class="category-overlay"></div>
+                    </div>
+                    <div class="category-content">
+                        <span class="category-tag">Italian</span>
+                        <h3 class="category-name">Pizza</h3>
+                        <p class="category-count">1,240 restaurants</p>
+                        <div class="category-arrow">→</div>
+                    </div>
+                </a>
+                <a href="#" class="category-card" style="--cat-color: #e85d2e;">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&h=400&fit=crop"
+                            alt="Burgers" loading="lazy">
+                        <div class="category-overlay"></div>
+                    </div>
+                    <div class="category-content">
+                        <span class="category-tag">American</span>
+                        <h3 class="category-name">Burgers</h3>
+                        <p class="category-count">980 restaurants</p>
+                        <div class="category-arrow">→</div>
+                    </div>
+                </a>
+                <a href="#" class="category-card" style="--cat-color: #f59e0b;">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1525755662778-989d0524087e?w=500&h=400&fit=crop"
+                            alt="Chinese" loading="lazy">
+                        <div class="category-overlay"></div>
+                    </div>
+                    <div class="category-content">
+                        <span class="category-tag">Asian</span>
+                        <h3 class="category-name">Chinese</h3>
+                        <p class="category-count">750 restaurants</p>
+                        <div class="category-arrow">→</div>
+                    </div>
+                </a>
+                <a href="#" class="category-card" style="--cat-color: #ec4899;">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=500&h=400&fit=crop"
+                            alt="Desserts" loading="lazy">
+                        <div class="category-overlay"></div>
+                    </div>
+                    <div class="category-content">
+                        <span class="category-tag">Sweet Treats</span>
+                        <h3 class="category-name">Desserts</h3>
+                        <p class="category-count">620 restaurants</p>
+                        <div class="category-arrow">→</div>
+                    </div>
+                </a>
+                <a href="#" class="category-card" style="--cat-color: #10b981;">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&h=400&fit=crop"
+                            alt="Healthy" loading="lazy">
+                        <div class="category-overlay"></div>
+                    </div>
+                    <div class="category-content">
+                        <span class="category-tag">Healthy</span>
+                        <h3 class="category-name">Salads & Bowls</h3>
+                        <p class="category-count">480 restaurants</p>
+                        <div class="category-arrow">→</div>
+                    </div>
+                </a>
+                <a href="#" class="category-card" style="--cat-color: #8b5cf6;">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=500&h=400&fit=crop"
+                            alt="Japanese" loading="lazy">
+                        <div class="category-overlay"></div>
+                    </div>
+                    <div class="category-content">
+                        <span class="category-tag">Japanese</span>
+                        <h3 class="category-name">Sushi & Ramen</h3>
+                        <p class="category-count">420 restaurants</p>
+                        <div class="category-arrow">→</div>
+                    </div>
+                </a>
+                <a href="#" class="category-card" style="--cat-color: #ef4444;">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=500&h=400&fit=crop"
+                            alt="Mexican" loading="lazy">
+                        <div class="category-overlay"></div>
+                    </div>
+                    <div class="category-content">
+                        <span class="category-tag">Mexican</span>
+                        <h3 class="category-name">Mexican</h3>
+                        <p class="category-count">380 restaurants</p>
+                        <div class="category-arrow">→</div>
+                    </div>
+                </a>
+                <a href="#" class="category-card" style="--cat-color: #06b6d4;">
+                    <div class="category-image">
+                        <img src="images/breakfast.jpg"
+                            alt="Breakfast" loading="lazy">
+                        <div class="category-overlay"></div>
+                    </div>
+                    <div class="category-content">
+                        <span class="category-tag">Morning</span>
+                        <h3 class="category-name">Breakfast</h3>
+                        <p class="category-count">560 restaurants</p>
+                        <div class="category-arrow">→</div>
+                    </div>
+                </a>
+                <a href="#" class="category-card" style="--cat-color: #f97316;">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500&h=400&fit=crop"
+                            alt="Indian" loading="lazy">
+                        <div class="category-overlay"></div>
+                    </div>
+                    <div class="category-content">
+                        <span class="category-tag">Indian</span>
+                        <h3 class="category-name">Indian Cuisine</h3>
+                        <p class="category-count">1,100 restaurants</p>
+                        <div class="category-arrow">→</div>
+                    </div>
+                </a>
+            </div>
+            <div class="section-cta">
+                <a href="#" class="btn btn-outline btn-large">View All 25+ Cuisines</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works" aria-labelledby="how-title">
+        <div class="container">
+            <header class="section-header">
+                <span class="section-tag">Simple Process</span>
+                <h2 id="how-title" class="section-title">How Yes Food Works</h2>
+                <p class="section-subtitle">Three simple steps to delicious food at your door</p>
+            </header>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">🔍</div>
+                    <h3 class="step-title">Enter Your Address</h3>
+                    <p class="step-description">Type your delivery location and we'll show you all restaurants
+                        delivering to your area.</p>
+                    <div class="step-visual">
+                        <img src="images/adress.jpg"
+                            alt="Search location" loading="lazy">
+                    </div>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">🛒</div>
+                    <h3 class="step-title">Choose & Order</h3>
+                    <p class="step-description">Browse menus, read reviews, apply coupons, and place your order with
+                        secure payment.</p>
+                    <div class="step-visual">
+                        <img src="images/order.jpg"
+                            alt="Order food" loading="lazy">
+                    </div>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">🚀</div>
+                    <h3 class="step-title">Track & Enjoy</h3>
+                    <p class="step-description">Track your order in real-time from kitchen to door. Rate your experience
+                        after delivery.</p>
+                    <div class="step-visual">
+                        <img src="images/track.jpg"
+                            alt="Track delivery" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Restaurants Section -->
+    <section class="restaurants" id="restaurants" aria-labelledby="restaurants-title">
+        <div class="container">
+            <header class="section-header">
+                <span class="section-tag">Top Picks</span>
+                <h2 id="restaurants-title" class="section-title">Featured Restaurants</h2>
+                <p class="section-subtitle">Hand-picked favorites with exclusive deals</p>
+            </header>
+            <div class="filter-tabs" role="tablist" aria-label="Filter restaurants">
+                <button class="filter-tab active" role="tab" aria-selected="true">All</button>
+                <button class="filter-tab" role="tab" aria-selected="false">🔥 Trending</button>
+                <button class="filter-tab" role="tab" aria-selected="false">🌱 Vegetarian</button>
+                <button class="filter-tab" role="tab" aria-selected="false">⚡ Quick Delivery</button>
+                <button class="filter-tab" role="tab" aria-selected="false">🎁 Offers</button>
+                <button class="filter-tab" role="tab" aria-selected="false">⭐ Top Rated</button>
+            </div>
+            <div class="restaurants-grid">
+                <article class="restaurant-card">
+                    <div class="restaurant-image">
+                        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600&h=400&fit=crop"
+                            alt="Pizza Palace" loading="lazy">
+                        <div class="restaurant-badges">
+                            <span class="badge badge-hot">Best Seller</span>
+                            <span class="badge badge-offer">40% OFF</span>
+                        </div>
+                        <button class="favorite-btn" aria-label="Add to favorites">♡</button>
+                    </div>
+                    <div class="restaurant-info">
+                        <div class="restaurant-header">
+                            <div>
+                                <h3 class="restaurant-name">Pizza Palace</h3>
+                                <p class="restaurant-cuisine">Italian • Pizza • Pasta • Wine</p>
+                            </div>
+                            <div class="restaurant-rating">
+                                <span class="rating-star">★</span>
+                                <span class="rating-value">4.6</span>
+                                <span class="rating-count">(2.4k reviews)</span>
+                            </div>
+                        </div>
+                        <div class="restaurant-meta">
+                            <span class="meta-item">⏱ 20-25 min</span>
+                            <span class="meta-divider">•</span>
+                            <span class="meta-item">₹300 for two</span>
+                            <span class="meta-divider">•</span>
+                            <span class="meta-item">4.2 km</span>
+                        </div>
+                        <div class="restaurant-tags">
+                            <span class="tag tag-veg">Veg Friendly</span>
+                            <span class="tag tag-halal">Halal</span>
+                            <span class="tag tag-delivery">Free Delivery</span>
+                        </div>
+                        <div class="restaurant-offer">
+                            <span class="offer-icon">🎁</span>
+                            <span>Flat 40% OFF up to ₹100 on first order | Use code: YESFOOD40</span>
+                        </div>
+                        <button class="btn btn-outline btn-block">View Menu & Order</button>
+                    </div>
+                </article>
+                <article class="restaurant-card">
+                    <div class="restaurant-image">
+                        <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=600&h=400&fit=crop"
+                            alt="Burger Hub" loading="lazy">
+                        <div class="restaurant-badges">
+                            <span class="badge badge-trending">Trending</span>
+                            <span class="badge badge-offer">Buy 1 Get 1</span>
+                        </div>
+                        <button class="favorite-btn" aria-label="Add to favorites">♡</button>
+                    </div>
+                    <div class="restaurant-info">
+                        <div class="restaurant-header">
+                            <div>
+                                <h3 class="restaurant-name">Burger Hub</h3>
+                                <p class="restaurant-cuisine">American • Burgers • Fries • Shakes</p>
+                            </div>
+                            <div class="restaurant-rating">
+                                <span class="rating-star">★</span>
+                                <span class="rating-value">4.4</span>
+                                <span class="rating-count">(1.8k reviews)</span>
+                            </div>
+                        </div>
+                        <div class="restaurant-meta">
+                            <span class="meta-item">⏱ 25-30 min</span>
+                            <span class="meta-divider">•</span>
+                            <span class="meta-item">₹200 for two</span>
+                            <span class="meta-divider">•</span>
+                            <span class="meta-item">3.1 km</span>
+                        </div>
+                        <div class="restaurant-tags">
+                            <span class="tag tag-nonveg">Non-Veg</span>
+                            <span class="tag tag-delivery">Free Delivery</span>
+                        </div>
+                        <div class="restaurant-offer">
+                            <span class="offer-icon">🍔</span>
+                            <span>Buy 1 Get 1 Free on all burgers | Weekend Special</span>
+                        </div>
+                        <button class="btn btn-outline btn-block">View Menu & Order</button>
+                    </div>
+                </article>
+                <article class="restaurant-card">
+                    <div class="restaurant-image">
+                        <img src="https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=600&h=400&fit=crop"
+                            alt="Sushi Zen" loading="lazy">
+                        <div class="restaurant-badges">
+                            <span class="badge badge-premium">Premium</span>
+                            <span class="badge badge-rating">4.8★</span>
+                        </div>
+                        <button class="favorite-btn" aria-label="Add to favorites">♡</button>
+                    </div>
+                    <div class="restaurant-info">
+                        <div class="restaurant-header">
+                            <div>
+                                <h3 class="restaurant-name">Sushi Zen</h3>
+                                <p class="restaurant-cuisine">Japanese • Sushi • Ramen • Sake</p>
+                            </div>
+                            <div class="restaurant-rating">
+                                <span class="rating-star">★</span>
+                                <span class="rating-value">4.8</span>
+                                <span class="rating-count">(3.2k reviews)</span>
+                            </div>
+                        </div>
+                        <div class="restaurant-meta">
+                            <span class="meta-item">⏱ 30-35 min</span>
+                            <span class="meta-divider">•</span>
+                            <span class="meta-item">₹600 for two</span>
+                            <span class="meta-divider">•</span>
+                            <span class="meta-item">5.5 km</span>
+                        </div>
+                        <div class="restaurant-tags">
+                            <span class="tag tag-nonveg">Non-Veg</span>
+                            <span class="tag tag-delivery">₹30 Delivery</span>
+                        </div>
+                        <div class="restaurant-offer">
+                            <span class="offer-icon">🍣</span>
+                            <span>Complimentary Miso Soup with orders above ₹500</span>
+                        </div>
+                        <button class="btn btn-outline btn-block">View Menu & Order</button>
+                    </div>
+                </article>
+                <article class="restaurant-card">
+                    <div class="restaurant-image">
+                        <img src="images/dragon wok.jpg"
+                            alt="Dragon Wok" loading="lazy">
+                        <div class="restaurant-badges">
+                            <span class="badge badge-hot">Popular</span>
+                            <span class="badge badge-offer">30% OFF</span>
+                        </div>
+                        <button class="favorite-btn" aria-label="Add to favorites">♡</button>
+                    </div>
+                    <div class="restaurant-info">
+                        <div class="restaurant-header">
+                            <div>
+                                <h3 class="restaurant-name">Dragon Wok</h3>
+                                <p class="restaurant-cuisine">Chinese • Asian • Noodles • Dim Sum</p>
+                            </div>
+                            <div class="restaurant-rating">
+                                <span class="rating-star">★</span>
+                                <span class="rating-value">4.5</span>
+                                <span class="rating-count">(2.1k reviews)</span>
+                            </div>
+                        </div>
+                        <div class="restaurant-meta">
+                            <span class="meta-item">⏱ 20-25 min</span>
+                            <span class="meta-divider">•</span>
+                            <span class="meta-item">₹350 for two</span>
+                            <span class="meta-divider">•</span>
+                            <span class="meta-item">2.8 km</span>
+                        </div>
+                        <div class="restaurant-tags">
+                            <span class="tag tag-veg">Veg Friendly</span>
+                            <span class="tag tag-halal">Halal</span>
+                            <span class="tag tag-delivery">Free Delivery</span>
+                        </div>
+                        <div class="restaurant-offer">
+                            <span class="offer-icon">🥢</span>
+                            <span>30% OFF up to ₹150 | Min order ₹299</span>
+                        </div>
+                        <button class="btn btn-outline btn-block">View Menu & Order</button>
+                    </div>
+                </article>
+                <article class="restaurant-card">
+                    <div class="restaurant-image">
+                        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600&h=400&fit=crop"
+                            alt="Sweet Crumbs" loading="lazy">
+                        <div class="restaurant-badges">
+                            <span class="badge badge-new">New</span>
+                            <span class="badge badge-offer">25% OFF</span>
+                        </div>
+                        <button class="favorite-btn" aria-label="Add to favorites">♡</button>
+                    </div>
+                    <div class="restaurant-info">
+                        <div class="restaurant-header">
+                            <div>
+                                <h3 class="restaurant-name">Sweet Crumbs</h3>
+                                <p class="restaurant-cuisine">Desserts • Bakery • Coffee • Ice Cream</p>
+                            </div>
+                            <div class="restaurant-rating">
+                                <span class="rating-star">★</span>
+                                <span class="rating-value">4.6</span>
+                                <span class="rating-count">(980 reviews)</span>
+                            </div>
+                        </div>
+                        <div class="restaurant-meta">
+                            <span class="meta-item">⏱ 30-35 min</span>
+                            <span class="meta-divider">•</span>
+                            <span class="meta-item">₹250 for two</span>
+                            <span class="meta-divider">•</span>
+                            <span class="meta-item">1.9 km</span>
+                        </div>
+                        <div class="restaurant-tags">
+                            <span class="tag tag-veg">Vegetarian</span>
+                            <span class="tag tag-delivery">Free Delivery</span>
+                        </div>
+                        <div class="restaurant-offer">
+                            <span class="offer-icon">🍰</span>
+                            <span>Free Chocolate Lava Cake on orders above ₹400</span>
+                        </div>
+                        <button class="btn btn-outline btn-block">View Menu & Order</button>
+                    </div>
+                </article>
+                <article class="restaurant-card">
+                    <div class="restaurant-image">
+                        <img src="https://images.unsplash.com/photo-1551504734-5ee1c4a1479b?w=600&h=400&fit=crop"
+                            alt="Taco Town" loading="lazy">
+                        <div class="restaurant-badges">
+                            <span class="badge badge-spicy">Spicy</span>
+                            <span class="badge badge-offer">25% OFF</span>
+                        </div>
+                        <button class="favorite-btn" aria-label="Add to favorites">♡</button>
+                    </div>
+                    <div class="restaurant-info">
+                        <div class="restaurant-header">
+                            <div>
+                                <h3 class="restaurant-name">Taco Town</h3>
+                                <p class="restaurant-cuisine">Mexican • Tex-Mex • Burritos • Margaritas</p>
+                            </div>
+                            <div class="restaurant-rating">
+                                <span class="rating-star">★</span>
+                                <span class="rating-value">4.3</span>
+                                <span class="rating-count">(1.2k reviews)</span>
+                            </div>
+                        </div>
+                        <div class="restaurant-meta">
+                            <span class="meta-item">⏱ 25-30 min</span>
+                            <span class="meta-divider">•</span>
+                            <span class="meta-item">₹400 for two</span>
+                            <span class="meta-divider">•</span>
+                            <span class="meta-item">4.7 km</span>
+                        </div>
+                        <div class="restaurant-tags">
+                            <span class="tag tag-veg">Veg Options</span>
+                            <span class="tag tag-nonveg">Non-Veg</span>
+                        </div>
+                        <div class="restaurant-offer">
+                            <span class="offer-icon">🌮</span>
+                            <span>Free Guacamole with any burrito bowl order</span>
+                        </div>
+                        <button class="btn btn-outline btn-block">View Menu & Order</button>
+                    </div>
+                </article>
+                <article class="restaurant-card">
+                    <div class="restaurant-image">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600&h=400&fit=crop"
+                            alt="Green Bowl" loading="lazy">
+                        <div class="restaurant-badges">
+                            <span class="badge badge-healthy">Healthy</span>
+                            <span class="badge badge-offer">20% OFF</span>
+                        </div>
+                        <button class="favorite-btn" aria-label="Add to favorites">♡</button>
+                    </div>
+                    <div class="restaurant-info">
+                        <div class="restaurant-header">
+                            <div>
+                                <h3 class="restaurant-name">Green Bowl</h3>
+                                <p class="restaurant-cuisine">Healthy • Salads • Poke Bowls • Smoothies</p>
+                            </div>
+                            <div class="restaurant-rating">
+                                <span class="rating-star">★</span>
+                                <span class="rating-value">4.7</span>
+                                <span class="rating-count">(1.5k reviews)</span>
+                            </div>
+                        </div>
+                        <div class="restaurant-meta">
+                            <span class="meta-item">⏱ 15-20 min</span>
+                            <span class="meta-divider">•</span>
+                            <span class="meta-item">₹300 for two</span>
+                            <span class="meta-divider">•</span>
+                            <span class="meta-item">2.2 km</span>
+                        </div>
+                        <div class="restaurant-tags">
+                            <span class="tag tag-veg">Vegan Friendly</span>
+                            <span class="tag tag-delivery">Free Delivery</span>
+                        </div>
+                        <div class="restaurant-offer">
+                            <span class="offer-icon">🥗</span>
+                            <span>Free protein upgrade on all bowls today</span>
+                        </div>
+                        <button class="btn btn-outline btn-block">View Menu & Order</button>
+                    </div>
+                </article>
+            </div>
+            <div class="section-cta">
+                <a href="#" class="btn btn-primary btn-large">Explore All Restaurants →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" aria-labelledby="features-title">
+        <div class="container">
+            <header class="section-header">
+                <span class="section-tag">Why Choose Us</span>
+                <h2 id="features-title" class="section-title">Why Food Lovers Choose Yes Food</h2>
+                <p class="section-subtitle">We're not just another delivery app. We're your food companion.</p>
+            </header>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3 class="feature-title">Lightning Fast Delivery</h3>
+                    <p class="feature-description">Average 28-minute delivery with live GPS tracking from kitchen to
+                        your door.</p>
+                    <div class="feature-highlight">15 min in metro areas</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3 class="feature-title">Curated Restaurant Selection</h3>
+                    <p class="feature-description">Every restaurant is verified for quality, hygiene, and customer
+                        satisfaction.</p>
+                    <div class="feature-highlight">15,000+ partners</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3 class="feature-title">Best Price Guarantee</h3>
+                    <p class="feature-description">Same prices as dining in. Exclusive app-only deals and member
+                        discounts daily.</p>
+                    <div class="feature-highlight">Save up to 50%</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3 class="feature-title">Safe & Secure</h3>
+                    <p class="feature-description">Contactless delivery, secure payments, and 24/7 customer support.</p>
+                    <div class="feature-highlight">100% refund guarantee</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎁</div>
+                    <h3 class="feature-title">Yes Food Pro Membership</h3>
+                    <p class="feature-description">Unlimited free delivery, exclusive deals, priority support, and early
+                        access.</p>
+                    <div class="feature-highlight">Free 30-day trial</div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📱</div>
+                    <h3 class="feature-title">Smart Features</h3>
+                    <p class="feature-description">Group ordering, scheduled delivery, dietary filters, reorder in one
+                        tap.</p>
+                    <div class="feature-highlight">Built for convenience</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials" aria-labelledby="testimonials-title">
+        <div class="container">
+            <header class="section-header">
+                <span class="section-tag">Customer Love</span>
+                <h2 id="testimonials-title" class="section-title">What Our Customers Say</h2>
+                <p class="section-subtitle">Real reviews from real food lovers across India</p>
+            </header>
+            <div class="testimonials-grid">
+                <article class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Yes Food has completely changed how I order food. The delivery is
+                        incredibly fast, the app is beautiful, and I love the exclusive deals. My go-to for late-night
+                        cravings!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=face"
+                                alt="Priya Sharma">
+                        </div>
+                        <div class="author-info">
+                            <strong>Priya Sharma</strong>
+                            <span>Bangalore · 47 orders</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-badge">Verified Customer</div>
+                </article>
+                <article class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"The Pro membership is worth every penny. Free delivery on everything,
+                        priority support, and early access to new restaurants. I've saved over ₹3,000 in delivery fees
+                        alone!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face"
+                                alt="Rahul Mehta">
+                        </div>
+                        <div class="author-info">
+                            <strong>Rahul Mehta</strong>
+                            <span>Mumbai · Pro Member · 128 orders</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-badge">Yes Food Pro Member</div>
+                </article>
+                <article class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Best customer service I've ever experienced. Had an issue with my order
+                        and they resolved it in 2 minutes with a full refund plus credit. The food quality is
+                        consistently amazing."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face"
+                                alt="Anjali Patel">
+                        </div>
+                        <div class="author-info">
+                            <strong>Anjali Patel</strong>
+                            <span>Delhi · 89 orders</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-badge">Verified Customer</div>
+                </article>
+                <article class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Love the variety! From street food to fine dining, everything is on one
+                        app. The dietary filters (vegan, gluten-free, halal) make it so easy to find exactly what I can
+                        eat."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop&crop=face"
+                                alt="Vikram Singh">
+                        </div>
+                        <div class="author-info">
+                            <strong>Vikram Singh</strong>
+                            <span>Hyderabad · 63 orders</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-badge">Verified Customer</div>
+                </article>
+                <article class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Group ordering feature is a game changer for office lunches. Everyone
+                        adds their items, one person pays, and it all arrives together. No more collecting cash from
+                        colleagues!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&h=100&fit=crop&crop=face"
+                                alt="Sneha Reddy">
+                        </div>
+                        <div class="author-info">
+                            <strong>Sneha Reddy</strong>
+                            <span>Chennai · 34 orders</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-badge">Verified Customer</div>
+                </article>
+                <article class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"The scheduled delivery feature saved my anniversary dinner! Ordered in
+                        the morning for 7 PM delivery, everything arrived hot and on time. Thoughtful touches make all
+                        the difference."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face"
+                                alt="Arjun Kapoor">
+                        </div>
+                        <div class="author-info">
+                            <strong>Arjun Kapoor</strong>
+                            <span>Pune · 56 orders</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-badge">Verified Customer</div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Download Section -->
+    <section class="app-section" id="app" aria-labelledby="app-title">
+        <div class="container">
+            <div class="app-container">
+                <div class="app-visual">
+                    <div class="app-phones">
+                        <div class="app-phone phone-1">
+                            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=300&h=600&fit=crop"
+                                alt="Yes Food App Home" loading="lazy">
+                        </div>
+                        <div class="app-phone phone-2">
+                            <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=300&h=600&fit=crop"
+                                alt="Yes Food App Menu" loading="lazy">
+                        </div>
+                        <div class="app-phone phone-3">
+                            <img src="https://images.unsplash.com/photo-1567671960610-7c20b2677c00?w=300&h=600&fit=crop"
+                                alt="Yes Food App Tracking" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="app-floating-badge">
+                        <span class="badge-text">4.8★</span>
+                        <span class="badge-label">App Store Rating</span>
+                    </div>
+                </div>
+                <div class="app-content">
+                    <span class="section-tag">Download App</span>
+                    <h2 id="app-title" class="section-title">Take Yes Food Everywhere</h2>
+                    <p class="section-subtitle">Get the full experience with exclusive app-only features, faster
+                        ordering, and personalized recommendations.</p>
+                    <ul class="app-features">
+                        <li><span class="feature-check">✓</span> Exclusive app-only deals & coupons</li>
+                        <li><span class="feature-check">✓</span> Real-time order tracking with live map</li>
+                        <li><span class="feature-check">✓</span> One-tap reorder & group ordering</li>
+                        <li><span class="feature-check">✓</span> Smart dietary filters & preferences</li>
+                        <li><span class="feature-check">✓</span> Scheduled delivery & pickup options</li>
+                        <li><span class="feature-check">✓</span> Priority customer support</li>
+                    </ul>
+                    <div class="app-buttons">
+                        <a href="#" class="app-store-btn">
+                            <div class="app-store-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M18.71 3.91c-.27-.59-.93-1.02-1.58-1.02h-2.86c-.66 0-1.31.43-1.58 1.02-.15.33-.23.71-.23 1.11v4.04c-.94.64-1.52 1.67-1.52 2.86v5.31c0 1.11.7 2.12 1.78 2.47 1.01.31 2.04-.33 2.35-1.33.16-.5.24-1.02.24-1.55v-5.18c0-.54-.16-1.04-.39-1.43.4-.41.65-.95.65-1.52 0-1.29-.84-2.35-2.01-2.66v-1.05c0-.38.07-.76.22-1.11zm-3.44 1.83c.25 0 .49.11.64.3.14.19.2.42.2.67v3.92c-.64-.31-1.18-.85-1.18-1.58 0-.93.79-1.67 1.84-1.67.83 0 1.55.54 1.8.1.31-.27.47-.71.47-1.14 0-.56-.27-1.05-.73-1.35-.33-.21-.7-.31-1.1-.31-.62 0-1.1.18-1.44.51-.27.26-.41.64-.41 1.06v3.82c.71.45 1.4.69 2.15.69.68 0 1.29-.37 1.57-.95.14-.3.1-.6.1-.91v-4.06c0-.42-.07-.82-.22-1.17z" />
+                                </svg>
+                            </div>
+                            <div class="app-store-text">
+                                <span class="app-store-small">Download on the</span>
+                                <span class="app-store-large">App Store</span>
+                            </div>
+                        </a>
+                        <a href="#" class="app-store-btn play-store">
+                            <div class="app-store-icon">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12.54 0C5.63 0 0 5.58 0 12.48 0 19.38 5.63 24.96 12.54 24.96 19.46 24.96 25.09 19.38 25.09 12.48 25.09 5.58 19.46 0 12.54 0zm4.78 18.81c0 .82-.41 1.23-1.24 1.23-.69 0-1.14-.33-1.43-.83l-2.31-4.12-.94 3.86c-.2.73-.74 1.19-1.38 1.19-.8 0-1.38-.53-1.38-1.39v-7.9c0-.73.4-1.19 1.17-1.19.37 0 .74.17.98.44l2.62 1.94 2.33-4.18c.2-.3.57-.47.96-.47.63 0 1.1.37 1.23.93.11.53-.07 1.13-.52 1.52l-2.95 5.24c-.52.85-1.36 1.36-2.12 1.36zm-4.78-14.49c-.82 0-1.49.55-1.49 1.49 0 .82.55 1.49 1.49 1.49.8 0 1.46-.55 1.46-1.49 0-.77-.53-1.46-1.46-1.46z" />
+                                </svg>
+                            </div>
+                            <div class="app-store-text">
+                                <span class="app-store-small">Get it on</span>
+                                <span class="app-store-large">Google Play</span>
+                            </div>
+                        </a>
+                    </div>
+                    <p class="app-disclaimer">Or scan the QR code to download</p>
+                    <div class="qr-code" aria-label="QR code to download app">
+                        <img src="https://api.qrserver.com/v1/create-qr-code/?size=120x120&data=https://yesfood.app/download"
+                            alt="Download QR Code">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter" aria-labelledby="newsletter-title">
+        <div class="container">
+            <div class="newsletter-container">
+                <div class="newsletter-content">
+                    <span class="section-tag">Stay Updated</span>
+                    <h2 id="newsletter-title" class="section-title">Get Delicious Deals in Your Inbox</h2>
+                    <p class="section-subtitle">Join 500,000+ food lovers who get exclusive offers, new restaurant
+                        alerts, and food trends every week.</p>
+                    <form class="newsletter-form" action="#" method="post">
+                        <div class="form-group">
+                            <input type="email" class="newsletter-input" placeholder="Enter your email address" required
+                                autocomplete="email">
+                            <button type="submit" class="btn btn-primary newsletter-btn">Subscribe</button>
+                        </div>
+                        <p class="form-disclaimer">No spam, unsubscribe anytime. By subscribing, you agree to our <a
+                                href="#">Privacy Policy</a>.</p>
+                    </form>
+                    <div class="newsletter-trust">
+                        <div class="trust-item">
+                            <span class="trust-number">500K+</span>
+                            <span class="trust-label">Subscribers</span>
+                        </div>
+                        <div class="trust-item">
+                            <span class="trust-number">Weekly</span>
+                            <span class="trust-label">Food Digest</span>
+                        </div>
+                        <div class="trust-item">
+                            <span class="trust-number">100%</span>
+                            <span class="trust-label">Free Forever</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="newsletter-visual">
+                    <div class="newsletter-illustration">
+                        <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=500&h=400&fit=crop"
+                            alt="Person reading newsletter on laptop" loading="lazy">
+                    </div>
+                    <div class="floating-coupon">
+                        <div class="coupon-tag">🎁</div>
+                        <div class="coupon-code">WELCOME50</div>
+                        <div class="coupon-desc">50% OFF first order</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <span class="logo-badge">✓</span>
+                        <span class="logo-text">Yes Food</span>
+                    </a>
+                    <p class="footer-tagline">India's most loved food delivery platform. Order from 15,000+ restaurants
+                        with lightning-fast delivery and exclusive deals.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Follow us on Twitter">𝕏</a>
+                        <a href="#" class="social-link" aria-label="Follow us on Instagram">📷</a>
+                        <a href="#" class="social-link" aria-label="Follow us on Facebook">f</a>
+                        <a href="#" class="social-link" aria-label="Follow us on YouTube">▶</a>
+                        <a href="#" class="social-link" aria-label="Follow us on LinkedIn">in</a>
+                    </div>
+                    <div class="app-download-footer">
+                        <a href="#" class="footer-app-btn">
+                            <span class="app-icon">📱</span>
+                            <div>
+                                <span class="app-store-small">Download on the</span>
+                                <span class="app-store-large">App Store</span>
+                            </div>
+                        </a>
+                        <a href="#" class="footer-app-btn">
+                            <span class="app-icon">🤖</span>
+                            <div>
+                                <span class="app-store-small">Get it on</span>
+                                <span class="app-store-large">Google Play</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <nav class="footer-nav" aria-label="Explore links">
+                    <h4 class="footer-heading">Explore</h4>
+                    <ul class="footer-links">
+                        <li><a href="#restaurants">Restaurants Near Me</a></li>
+                        <li><a href="#categories">All Cuisines</a></li>
+                        <li><a href="#">Cities We Serve</a></li>
+                        <li><a href="#">Offers & Deals</a></li>
+                        <li><a href="#">Yes Food Pro</a></li>
+                        <li><a href="#">Gift Cards</a></li>
+                        <li><a href="#">Corporate Orders</a></li>
+                        <li><a href="#">Food Trends Blog</a></li>
+                    </ul>
+                </nav>
+
+                <nav class="footer-nav" aria-label="Support links">
+                    <h4 class="footer-heading">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Track Your Order</a></li>
+                        <li><a href="#">Refund & Cancellation</a></li>
+                        <li><a href="#">Food Safety</a></li>
+                        <li><a href="#">Accessibility</a></li>
+                    </ul>
+                </nav>
+
+                <nav class="footer-nav" aria-label="Company links">
+                    <h4 class="footer-heading">Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About Yes Food</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press Kit</a></li>
+                        <li><a href="#">Partner With Us</a></li>
+                        <li><a href="#">Investor Relations</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                    </ul>
+                </nav>
+
+                <nav class="footer-nav" aria-label="Legal links">
+                    <h4 class="footer-heading">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">Data Protection</a></li>
+                        <li><a href="#">Grievance Officer</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-bottom-left">
+                    <p class="copyright">© 2024 Yes Food. All rights reserved.</p>
+                    <p class="made-with">Made with ❤️ in India for food lovers everywhere</p>
+                </div>
+                <div class="footer-bottom-right">
+                    <nav class="footer-legal" aria-label="Footer legal links">
+                        <a href="#">Privacy</a>
+                        <span aria-hidden="true">·</span>
+                        <a href="#">Terms</a>
+                        <span aria-hidden="true">·</span>
+                        <a href="#">Cookies</a>
+                        <span aria-hidden="true">·</span>
+                        <a href="#">Security</a>
+                        <span aria-hidden="true">·</span>
+                        <a href="#">Sitemap</a>
+                    </nav>
+                    <div class="payment-methods">
+                        <span class="payment-label">Secure payments via</span>
+                        <div class="payment-icons">
+                            <span class="payment-icon">💳</span>
+                            <span class="payment-icon">📱</span>
+                            <span class="payment-icon">🏦</span>
+                            <span class="payment-icon">💰</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">↑</button>
+</body>
+
+</html>
